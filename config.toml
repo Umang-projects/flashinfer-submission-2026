@@ -1,8 +1,8 @@
 [solution]
-name = "my-team-solution-v1"      # Solution name
+name = "umang-fp8-b200-v1"      # Solution name
 definition = "fused_moe"          # Track: fused_moe | sparse_attention | gated_delta_net
-author = "team-name"              # Team/author name
+author = "Umang"              # Team/author name
 
 [build]
 language = "triton"               # triton | cuda
-entry_point = "kernel"            # Kernel function name
+entry_point = "kernel.py::fused_moe_forward"          # Kernel function name
